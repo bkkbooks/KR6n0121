@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR6n0121/v1
+canonical_location: https://kanripo.org/bkk/KR6n0121/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 觀總相論頌
+  identifiers:
+    alt_id:
+    - T31n1623
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1623.xml
+    old_id: T31n1623
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0121_000.yaml, hash: 'sha256:1d56a35c8ae835c35811cfbae857d3b27b8a0e1e509bf6b88f362562645ab169'}
+  - {seq: 1, filename: KR6n0121_001.yaml, hash: 'sha256:0d7f430297939478027b21f8fe6debc4f3018f3af7556415345cce127ae65400'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0121_000.markers.yaml, hash: 'sha256:1bafab0bb171affb65e91ae59ba8e2e51bb1b8c0f1aee2836326503e8e79658f'}
+  - {seq: 1, role: markers, filename: assets/KR6n0121_001.markers.yaml, hash: 'sha256:e1bb3fa553a4cf424e75e1884445669014f0cb6d91530e63686a347ffa41cf4b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0121_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 234
+  label: 觀總相論頌一卷
+  type: juan
+  level: 1
+hash: sha256:fb21f6fa9876904401727ec8acb5fcfc50cbc51ebc41333cc6ccfe2fb9bec22f

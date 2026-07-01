@@ -1,0 +1,32 @@
+canonical_identifier: bkk:krp/KR6n0121/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0121/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀總相論頌
+  identifiers:
+    krp: KR6n0121
+    cbeta: T31n1623
+    cbeta_old_id: T31n1623
+    authorityid: CA0001274
+    json_key: T1623
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1623.xml
+    old_id: T31n1623
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0121_000-T.yaml, hash: 'sha256:1d56a35c8ae835c35811cfbae857d3b27b8a0e1e509bf6b88f362562645ab169'}
+  - {seq: 1, filename: KR6n0121_001-T.yaml, hash: 'sha256:0d7f430297939478027b21f8fe6debc4f3018f3af7556415345cce127ae65400'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0121_000-T.markers.yaml, hash: 'sha256:a7c7d29bb4fdea8598c86f85c3e92d86590acf3ec927597165c27a02caa26ef4'}
+  - {seq: 1, role: markers, filename: assets/KR6n0121_001-T.markers.yaml, hash: 'sha256:83d31757ede1cf2815a89a4ab874ea2b7d43752fb094f63ea477b79bfa152996'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR6n0121_T_001-juan-start, span: [body, 0, 234]}
+  label: 觀總相論頌一卷
+  type: juan
+  level: 1
+hash: sha256:b9257870bbfa8450488464c70e46fff7723b73125297650577de120f32697fc9

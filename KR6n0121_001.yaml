@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0121/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 陳那菩薩造三藏法師義淨奉制譯諸有樂略者彼已顯方隅若有愛煩文為彼說總相由聲及義智俗言為本者是觀總相言此頌聲及義謂聲并義二此中二種智名聲兼義智彼為根本者謂即於因義由諸世間說以聲義智本是故勒為頌聲義及智義故略造斯論問名義連屬是俗說為本何以故今云但唯辨聲義答曰不如此縱有連屬聲唯名與義二諸有許共相所詮及能詮此中理印持咸攝入於此謂不相離性方許相連屬故今不別說由能詮名等唯局連屬門了彼所詮義故以總相性方得解了者後當以廣說故唯聲義智連屬道理成有餘復意樂此中名義二有三種差別謂聲并義二
+  hash: sha256:731df947329fef88bd6b96d0ac985bb52ee616784cb450623c48a6df08a0d733
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 觀總相論頌一卷, id: KR6n0121_T_001-juan-start, juan_n: '001', jhead: 觀總相論頌一卷}
+  - {type: 'cbeta:juan-end', offset: 234, content: 觀總相論頌一卷, id: KR6n0121_T_001-juan-end, juan_n: '001', jhead: 觀總相論頌一卷}
+metadata:
+  title: 觀總相論頌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1623.xml
+    old_id: T31n1623
+hash: sha256:0d7f430297939478027b21f8fe6debc4f3018f3af7556415345cce127ae65400

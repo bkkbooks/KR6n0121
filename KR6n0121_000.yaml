@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0121/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀總相論頌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1623.xml
+    old_id: T31n1623
+hash: sha256:1d56a35c8ae835c35811cfbae857d3b27b8a0e1e509bf6b88f362562645ab169
