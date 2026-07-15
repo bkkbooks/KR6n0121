@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0121/v1
 canonical_location: https://kanripo.org/bkk/KR6n0121/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 觀總相論頌
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0121_000.yaml, hash: 'sha256:1d56a35c8ae835c35811cfbae857d3b27b8a0e1e509bf6b88f362562645ab169'}
-  - {seq: 1, filename: KR6n0121_001.yaml, hash: 'sha256:0d7f430297939478027b21f8fe6debc4f3018f3af7556415345cce127ae65400'}
+  - {seq: 1, filename: KR6n0121_001.yaml, hash: 'sha256:b7f964a210440fa53c4084476cddbbb695d41a71e63f14ea27d2452ed9171808'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0121_000.markers.yaml, hash: 'sha256:1bafab0bb171affb65e91ae59ba8e2e51bb1b8c0f1aee2836326503e8e79658f'}
-  - {seq: 1, role: markers, filename: assets/KR6n0121_001.markers.yaml, hash: 'sha256:e1bb3fa553a4cf424e75e1884445669014f0cb6d91530e63686a347ffa41cf4b'}
+  - {seq: 1, role: markers, filename: assets/KR6n0121_001.markers.yaml, hash: 'sha256:4b00b929d2a5f42afcb6fb1f932bfe43d4e5d93dccec071cbad8308c908b80ae'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 觀總相論頌一卷
   type: juan
   level: 1
-hash: sha256:fb21f6fa9876904401727ec8acb5fcfc50cbc51ebc41333cc6ccfe2fb9bec22f
+hash: sha256:580c649292ad0ea4319c6c26d72b1d43955db26c764f6e1e3c44cee8a9e5fb3f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6n0121_000-T.markers.yaml, hash: 'sha256:a7c7d29bb4fdea8598c86f85c3e92d86590acf3ec927597165c27a02caa26ef4'}
   - {seq: 1, role: markers, filename: assets/KR6n0121_001-T.markers.yaml, hash: 'sha256:83d31757ede1cf2815a89a4ab874ea2b7d43752fb094f63ea477b79bfa152996'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6n0121_T_001-juan-start, span: [body, 0, 234]}
+- ref:
+    seq: 1
+    marker_id: KR6n0121_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 234
   label: 觀總相論頌一卷
   type: juan
   level: 1
